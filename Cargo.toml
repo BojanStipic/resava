@@ -8,7 +8,7 @@ edition = "2021"
 
 [dependencies]
 clap = { version = "4.6.10", features = ["derive", "wrap_help"] }
-thiserror = "2.0.21"
+thiserror = "2.0.24"
 regex = "1.13.2"
 strsim = "0.11.1"
 ignore = "0.4.35"
